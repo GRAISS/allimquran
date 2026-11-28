@@ -4014,7 +4014,6 @@ window.ALLIM_LANGUAGE_META = {
     mobileMenu.hidden = !open;
     menuButton.setAttribute("aria-expanded", String(open));
     menuButton.querySelector("use").setAttribute("href", open ? "#i-close" : "#i-menu");
-    if (open) document.querySelector(".site-header").classList.remove("is-header-hidden");
   });
   mobileMenu.querySelectorAll("a").forEach(function (link) {
     link.addEventListener("click", function () {
@@ -4039,72 +4038,6 @@ window.ALLIM_LANGUAGE_META = {
       });
     });
   });
-
-  var header = document.querySelector(".site-header");
-  var headerLastScroll = Math.max(window.scrollY, 0);
-  var headerScrollTicking = false;
-
-  function updateHeaderPosition() {
-    var currentScroll = Math.max(window.scrollY, 0);
-    var delta = currentScroll - headerLastScroll;
-    var menuIsOpen = menuButton.getAttribute("aria-expanded") === "true";
-    var activeHeaderElement = header.contains(document.activeElement) ? document.activeElement : null;
-    var headerHasFocus = activeHeaderElement && activeHeaderElement.matches(":focus-visible");
-
-    header.classList.toggle("is-scrolled", currentScroll > 18);
-
-    if (currentScroll <= 24 || menuIsOpen || headerHasFocus) {
-      header.classList.remove("is-header-hidden");
-    } else if (delta > 5 && currentScroll > 118) {
-      header.classList.add("is-header-hidden");
-    } else if (delta < -5) {
-      header.classList.remove("is-header-hidden");
-    }
-
-    if (Math.abs(delta) > 2 || currentScroll <= 24) headerLastScroll = currentScroll;
-    headerScrollTicking = false;
-  }
-
-  window.addEventListener("scroll", function () {
-    if (headerScrollTicking) return;
-    headerScrollTicking = true;
-    window.requestAnimationFrame(updateHeaderPosition);
-  }, { passive: true });
-  updateHeaderPosition();
-
-  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var heroProduct = document.querySelector(".hero-product");
-  var demo = document.querySelector(".recitation-demo");
-  if (!reduceMotion && heroProduct && demo && window.matchMedia("(pointer:fine)").matches) {
-    heroProduct.addEventListener("pointermove", function (event) {
-      var bounds = heroProduct.getBoundingClientRect();
-      var x = (event.clientX - bounds.left) / bounds.width - .5;
-      var y = (event.clientY - bounds.top) / bounds.height - .5;
-      demo.style.setProperty("--tilt-x", (x * 5).toFixed(2) + "deg");
-      demo.style.setProperty("--tilt-y", (y * -4).toFixed(2) + "deg");
-    });
-    heroProduct.addEventListener("pointerleave", function () {
-      demo.style.removeProperty("--tilt-x");
-      demo.style.removeProperty("--tilt-y");
-    });
-  }
-
-  if (!reduceMotion && "IntersectionObserver" in window) {
-    var revealTargets = document.querySelectorAll(".section-intro,.journey-visual,.journey-card,.heart-feature-copy,.heart-page-preview,.heart-film-copy,.heart-film-player,.intelligence-copy,.knowledge-map,.method-layout,.academy-intro,.academy-card,.ijazah-note,.academy-referral,.trust-heading,.trust-grid,.share-benefit-copy,.share-benefit-rule,.early-copy");
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: .12, rootMargin: "0px 0px -5%" });
-    revealTargets.forEach(function (element, index) {
-      element.classList.add("reveal-ready");
-      element.style.transitionDelay = Math.min(index % 4, 3) * 70 + "ms";
-      observer.observe(element);
-    });
-  }
 
   configureProductLinks();
   // The public page can render immediately; personal preferences wait for their owner.

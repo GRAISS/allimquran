@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-28",
+  "base_commit": "3834d659d78ef9d5cc609500c45771da9f027a14",
+  "upstream_main_verified": "24a9b74403ee8052f325dba3511d5442fd4d00c6",
+  "base_comparison": "The intervening upstream commit does not change homepage sources. The task branch retains the earlier base.",
+  "preview": "python scripts/preview_homepage.py; local assets and synthetic guest API only",
+  "languages": [
+    "ru",
+    "en",
+    "ar (RTL)"
+  ],
+  "viewports": [
+    [
+      1440,
+      1000
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "checks": {
+    "scroll_both_directions": "header stays in place",
+    "homepage_card_transforms": "none, including active cards",
+    "reveal_hidden_text": false,
+    "horizontal_overflow": false,
+    "broken_images": false,
+    "console_errors": [],
+    "mobile_menu": "opens, closes, links navigate; final top 75px equals header bottom",
+    "anchor_clearance": "journey top approximately 96px; desktop header bottom 82px, mobile 75px",
+    "page_bottom": "mobile Russian reaches footer; header remains visible"
+  },
+  "final_header_top": {
+    "desktop": 0,
+    "mobile": 0
+  },
+  "automated": {
+    "python_unittest": {
+      "run": 167,
+      "passed": 165,
+      "skipped": 2
+    },
+    "node_recitation": {
+      "passed": 36
+    },
+    "javascript_syntax": {
+      "scripts": 41
+    },
+    "ruff": "passed",
+    "package_build": "sdist and wheel passed"
+  },
+  "limitations": [
+    "No full test-site installation or migration: agreed environment commit manifest not supplied.",
+    "Guest API is synthetic; authenticated storage, lesson forms, audio services and production integrations were not exercised.",
+    "Responsive browser viewport checks are not physical iOS Safari or Android device tests.",
+    "Deployment must use the existing source-drift preflight and reconcile any server-only page edits before synchronization.",
+    "No production changes, merge or deployment performed."
+  ]
+}
