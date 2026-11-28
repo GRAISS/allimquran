@@ -16,7 +16,7 @@ class Handler(SimpleHTTPRequestHandler):
 			html = (
 				'<!doctype html><html lang="en"><head><meta charset="utf-8">'
 				'<meta name="viewport" content="width=device-width,initial-scale=1">'
-				'<title>ALLIM local scroll review</title><style>'
+				"<title>ALLIM local scroll review</title><style>"
 			)
 			html += (page / "css.css").read_text() + "</style></head><body>"
 			html += (page / "main_section_html.html").read_text()
