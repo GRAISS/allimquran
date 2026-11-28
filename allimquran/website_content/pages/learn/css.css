@@ -3333,3 +3333,24 @@ body.mushaf-view .quiet-recall-entry,
 @media (max-width: 480px) {
   .quiet-recall-actions > button { flex: 1 1 135px; }
 }
+
+/* The Arabic source is isolated from local editorial cards. */
+.tafsir-original { margin-block: 18px; padding: clamp(16px,3vw,28px); border: 1px solid var(--line); border-radius: var(--radius-lg); background: #fffefa; min-width: 0; }
+.tafsir-original-heading { display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: 16px; }
+.tafsir-original h3 { margin: 8px 0; font-size: clamp(20px,3vw,28px); }
+.tafsir-original-heading p,.tafsir-original-note,.tafsir-original-status { font-size: 13px; line-height: 1.65; color: var(--ink-soft); }
+.tafsir-original-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-block: 16px; }
+.tafsir-original-controls label { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+#tafsir-original-pages:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.tafsir-original button,.tafsir-original select,.tafsir-original a { min-height: 44px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 14px; background: white; color: var(--forest); font: inherit; font-size: 13px; text-decoration: none; }
+.tafsir-original button:not(:disabled),.tafsir-original select { cursor: pointer; }
+.tafsir-original button:disabled { opacity: .45; }
+.tafsir-original :is(button,select,a):focus-visible { outline: 3px solid var(--forest); outline-offset: 3px; }
+#tafsir-original-text { max-height: 72vh; overflow: auto; overscroll-behavior: contain; scrollbar-gutter: stable; min-width: 0; margin-block: 16px; padding-inline: 4px 12px; }
+#tafsir-original-text:empty { margin: 0; }
+#tafsir-original-text:focus-visible { outline: 3px solid var(--forest); outline-offset: 3px; }
+.tafsir-original-page { padding-block: 12px 24px; border-block-end: 1px solid var(--line); }
+.tafsir-original-reference { font-size: 12px; color: var(--ink-soft); }
+.tafsir-original-arabic { white-space: pre-wrap; overflow-wrap: anywhere; font-size: clamp(20px,2vw,25px); line-height: 2; text-align: start; }
+#tafsir-original-version { display: block; color: var(--ink-soft); margin-block-start: 12px; }
+.tafsir-original-status { min-height: 1.65em; }

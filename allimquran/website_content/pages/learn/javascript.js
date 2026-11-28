@@ -2011,8 +2011,79 @@ Object.assign(translations.ar, {"mushafNavigation": "التنقل في المص�
     "", "Аль-Фатиха", "Аль-Бакара", "Али Имран", "Ан-Ниса", "Аль-Маида", "Аль-Анам", "Аль-Араф", "Аль-Анфаль", "Ат-Тауба", "Юнус", "Худ", "Юсуф", "Ар-Рад", "Ибрахим", "Аль-Хиджр", "Ан-Нахль", "Аль-Исра", "Аль-Кахф", "Марьям", "Та Ха", "Аль-Анбия", "Аль-Хадж", "Аль-Муминун", "Ан-Нур", "Аль-Фуркан", "Аш-Шуара", "Ан-Намль", "Аль-Касас", "Аль-Анкабут", "Ар-Рум", "Лукман", "Ас-Саджда", "Аль-Ахзаб", "Саба", "Фатыр", "Ясин", "Ас-Саффат", "Сад", "Аз-Зумар", "Гафир", "Фуссилат", "Аш-Шура", "Аз-Зухруф", "Ад-Духан", "Аль-Джасия", "Аль-Ахкаф", "Мухаммад", "Аль-Фатх", "Аль-Худжурат", "Каф", "Аз-Зарият", "Ат-Тур", "Ан-Наджм", "Аль-Камар", "Ар-Рахман", "Аль-Вакиа", "Аль-Хадид", "Аль-Муджадиля", "Аль-Хашр", "Аль-Мумтахана", "Ас-Сафф", "Аль-Джумуа", "Аль-Мунафикун", "Ат-Тагабун", "Ат-Талак", "Ат-Тахрим", "Аль-Мульк", "Аль-Калам", "Аль-Хакка", "Аль-Мааридж", "Нух", "Аль-Джинн", "Аль-Муззаммиль", "Аль-Муддассир", "Аль-Кияма", "Аль-Инсан", "Аль-Мурсалят", "Ан-Наба", "Ан-Назиат", "Абаса", "Ат-Таквир", "Аль-Инфитар", "Аль-Мутаффифин", "Аль-Иншикак", "Аль-Бурудж", "Ат-Тарик", "Аль-Аля", "Аль-Гашия", "Аль-Фаджр", "Аль-Балад", "Аш-Шамс", "Аль-Лейль", "Ад-Духа", "Аш-Шарх", "Ат-Тин", "Аль-Алак", "Аль-Кадр", "Аль-Баййина", "Аз-Зальзаля", "Аль-Адият", "Аль-Кариа", "Ат-Такасур", "Аль-Аср", "Аль-Хумаза", "Аль-Филь", "Курайш", "Аль-Маун", "Аль-Каусар", "Аль-Кафирун", "Ан-Наср", "Аль-Масад", "Аль-Ихляс", "Аль-Фаляк", "Ан-Нас"
   ];
 
+  Object.assign(translations.ru, {
+    "tafsirIntro": "Читайте арабский оригинал «Адва аль-Баян» здесь. Редакционные карточки помогают разобрать отдельные аяты.",
+    "tafsirOriginalTitle": "Арабский оригинал в приложении",
+    "tafsirOriginalNote": "Оригинальный текст по выгрузке Quranpedia. Сохранены привязки источника: отдельная запись есть не для каждого аята. В режиме суры доступны все её материалы в этой версии, включая приложения в расположении источника.",
+    "tafsirOpenSource": "Открыть источник",
+    "tafsirReadScope": "Читать",
+    "tafsirScopeAyah": "Выбранный аят",
+    "tafsirScopeSurah": "Суру частями",
+    "tafsirPreviousPart": "Предыдущая часть",
+    "tafsirNextPart": "Следующая часть",
+    "tafsirReload": "Повторить загрузку",
+    "tafsirOriginalLoading": "Загружаем арабский оригинал…",
+    "tafsirOriginalReady": "Показаны страницы книги по привязке источника",
+    "tafsirOriginalUnavailable": "Не удалось загрузить текст. Повторите загрузку или откройте источник.",
+    "sourceBoundAi": "Помощник по карточке",
+    "tafsirResearcher": "Разбор проверенной карточки",
+    "tafsirOriginalMissing": "В этой версии нет отдельной привязки к выбранному аяту. Материалы суры можно прочитать здесь.",
+    "tafsirReadSurah": "Читать материалы суры",
+    "tafsirSourceAnchor": "Привязка источника",
+    "tafsirVolume": "Том",
+    "tafsirPrintedPage": "Страница",
+    "tafsirOriginalText": "Арабский текст книги"
+});
+  Object.assign(translations.en, {
+    "tafsirIntro": "Read the Arabic original of Adwa al-Bayan here. Editorial cards help you study selected verses.",
+    "tafsirOriginalTitle": "Read the Arabic original here",
+    "tafsirOriginalNote": "Original text from the Quranpedia export. Source anchors are preserved; not every verse has a separate entry. Surah mode includes all materials assigned to it in this edition, including appendices in their source placement.",
+    "tafsirOpenSource": "View source",
+    "tafsirReadScope": "Read",
+    "tafsirScopeAyah": "Selected verse",
+    "tafsirScopeSurah": "Surah in parts",
+    "tafsirPreviousPart": "Previous part",
+    "tafsirNextPart": "Next part",
+    "tafsirReload": "Retry loading",
+    "tafsirOriginalLoading": "Loading the Arabic original…",
+    "tafsirOriginalReady": "Book pages shown using the source anchor",
+    "tafsirOriginalUnavailable": "The text could not load. Try again or open the source.",
+    "sourceBoundAi": "Card assistant",
+    "tafsirResearcher": "Explore the reviewed card",
+    "tafsirOriginalMissing": "This edition has no separate anchor for the selected verse. You can read the surah materials here.",
+    "tafsirReadSurah": "Read surah materials",
+    "tafsirSourceAnchor": "Source anchor",
+    "tafsirVolume": "Volume",
+    "tafsirPrintedPage": "Page",
+    "tafsirOriginalText": "Arabic book text"
+});
+  Object.assign(translations.ar, {
+    "tafsirIntro": "اقرأ النص العربي لأضواء البيان هنا، واستعن بالبطاقات التحريرية لدراسة آيات مختارة.",
+    "tafsirOriginalTitle": "النص الأصلي داخل التطبيق",
+    "tafsirOriginalNote": "النص الأصلي من نسخة الموسوعة القرآنية. حُفظ ربط النص بالآيات كما في المصدر، ولا توجد مادة مستقلة لكل آية. يعرض وضع السورة جميع المواد المرتبطة بها في هذه النسخة، بما فيها الملاحق في مواضعها بالمصدر.",
+    "tafsirOpenSource": "فتح المصدر",
+    "tafsirReadScope": "اقرأ",
+    "tafsirScopeAyah": "الآية المختارة",
+    "tafsirScopeSurah": "السورة على أجزاء",
+    "tafsirPreviousPart": "الجزء السابق",
+    "tafsirNextPart": "الجزء التالي",
+    "tafsirReload": "إعادة المحاولة",
+    "tafsirOriginalLoading": "جارٍ تحميل النص الأصلي…",
+    "tafsirOriginalReady": "صفحات الكتاب وفق ربط المصدر بالآية",
+    "tafsirOriginalUnavailable": "تعذّر تحميل النص. أعد المحاولة أو افتح المصدر.",
+    "sourceBoundAi": "مساعد البطاقة",
+    "tafsirResearcher": "دراسة البطاقة المراجعة",
+    "tafsirOriginalMissing": "لا توجد في هذه النسخة مادة مرتبطة مباشرة بالآية المختارة. يمكنك قراءة مواد السورة هنا.",
+    "tafsirReadSurah": "قراءة مواد السورة",
+    "tafsirSourceAnchor": "ربط المصدر",
+    "tafsirVolume": "الجزء",
+    "tafsirPrintedPage": "الصفحة",
+    "tafsirOriginalText": "النص العربي للكتاب"
+});
+
   var corpus = window.QuranCompanionData && window.QuranCompanionData.surahs ? window.QuranCompanionData.surahs : [];
   var tafsirData = window.QuranCompanionTafsir || { source: {}, entries: {} };
+  var tafsirReader = { scope: "ayah", start: 0, selection: "", key: "", request: 0, controller: null, cache: {}, status: "tafsirOriginalLoading", bound: false };
   // Stage-one feedback describes text evidence, never certified pronunciation.
   Object.assign(translations.ru, {
     enhancedRecognition: "Браузер · основной вариант",
@@ -2640,6 +2711,137 @@ Object.assign(translations.ar, {"mushafNavigation": "التنقل في المص�
     return svg;
   }
 
+  function validateTafsirOriginal(data, surah) {
+    if (!data || data.schema !== 1 || data.book !== 308 || data.surah !== surah ||
+        !/^\d{4}-\d{2}-\d{2}$/.test(data.version || "") || !Array.isArray(data.entries) ||
+        !data.entries.length || data.entries.length > 286) throw new Error("Invalid tafsir source");
+    var previous = 0;
+    data.entries.forEach(function (entry) {
+      if (!Number.isInteger(entry.ayah) || entry.ayah <= previous || entry.ayah > 286 ||
+          !Array.isArray(entry.pages) || !entry.pages.length) throw new Error("Invalid source anchor");
+      previous = entry.ayah;
+      entry.pages.forEach(function (page) {
+        if (typeof page.text !== "string" || !page.text.trim() || typeof page.part !== "string" ||
+            !Number.isInteger(page.page) || page.page < 1) throw new Error("Invalid source page");
+      });
+    });
+    return data;
+  }
+
+  function selectTafsirOriginalPages(data, ayah, scope) {
+    var pages = [];
+    data.entries.forEach(function (entry) {
+      if (scope !== "surah" && entry.ayah !== ayah) return;
+      entry.pages.forEach(function (page) { pages.push({ anchor: entry.ayah, part: page.part, page: page.page, text: page.text }); });
+    });
+    return pages;
+  }
+
+  function setTafsirOriginalStatus(key, suffix) {
+    tafsirReader.status = key;
+    var status = document.getElementById("tafsir-original-status");
+    if (status) status.textContent = t(key) + (suffix ? " · " + suffix : "");
+  }
+
+  function showTafsirOriginal(data, ayah) {
+    var host = document.getElementById("tafsir-original-text");
+    var pages = selectTafsirOriginalPages(data, ayah, tafsirReader.scope);
+    tafsirReader.start = Math.max(0, Math.min(tafsirReader.start, Math.max(0, pages.length - 1)));
+    var start = Math.floor(tafsirReader.start / 4) * 4;
+    tafsirReader.start = start;
+    host.replaceChildren();
+    host.setAttribute("aria-busy", "false");
+    document.getElementById("tafsir-original-read-surah").hidden = pages.length !== 0;
+    document.getElementById("tafsir-original-pages").hidden = pages.length <= 4;
+    document.getElementById("tafsir-original-prev").disabled = start === 0;
+    document.getElementById("tafsir-original-next").disabled = start + 4 >= pages.length;
+    document.getElementById("tafsir-original-range").textContent = (start + 1) + "–" + Math.min(start + 4, pages.length) + " / " + pages.length;
+    document.getElementById("tafsir-original-version").textContent = "Quranpedia · " + data.version;
+    setTafsirOriginalStatus(pages.length ? "tafsirOriginalReady" : "tafsirOriginalMissing", data.surah + (tafsirReader.scope === "ayah" ? ":" + ayah : ""));
+    pages.slice(start, start + 4).forEach(function (page) {
+      var article = document.createElement("article");
+      article.className = "tafsir-original-page";
+      var reference = document.createElement("p");
+      reference.className = "tafsir-original-reference";
+      reference.textContent = t("tafsirSourceAnchor") + " " + data.surah + ":" + page.anchor +
+        " · " + t("tafsirVolume") + " " + page.part + " · " + t("tafsirPrintedPage") + " " + page.page;
+      var text = document.createElement("p");
+      text.className = "tafsir-original-arabic";
+      text.lang = "ar";
+      text.dir = "rtl";
+      text.textContent = page.text;
+      article.appendChild(reference);
+      article.appendChild(text);
+      host.appendChild(article);
+    });
+    host.scrollTop = 0;
+  }
+
+  function renderTafsirOriginal(force) {
+    var host = document.getElementById("tafsir-original-text");
+    var view = document.getElementById("view-tafsir");
+    if (!host || !view || !currentSurah || !currentVerse) return;
+    var surah = Number(currentSurah.id), ayah = Number(currentVerse.ayah);
+    if (!Number.isInteger(surah) || surah < 1 || surah > 114 || !Number.isInteger(ayah) || ayah < 1 || ayah > 286) return;
+    var selection = surah + ":" + ayah;
+    if (tafsirReader.selection !== selection) { tafsirReader.selection = selection; tafsirReader.start = 0; }
+    if (!tafsirReader.bound) {
+      tafsirReader.bound = true;
+      document.getElementById("tafsir-original-scope").addEventListener("change", function (event) {
+        tafsirReader.scope = event.target.value === "surah" ? "surah" : "ayah";
+        tafsirReader.start = 0;
+        renderTafsirOriginal();
+      });
+      document.getElementById("tafsir-original-read-surah").addEventListener("click", function () {
+        tafsirReader.scope = "surah"; tafsirReader.start = 0; renderTafsirOriginal();
+      });
+      document.getElementById("tafsir-original-prev").addEventListener("click", function () {
+        tafsirReader.start = Math.max(0, tafsirReader.start - 4); renderTafsirOriginal();
+      });
+      document.getElementById("tafsir-original-next").addEventListener("click", function () {
+        tafsirReader.start += 4; renderTafsirOriginal();
+      });
+      document.getElementById("tafsir-original-retry").addEventListener("click", function () { renderTafsirOriginal(true); });
+    }
+    document.getElementById("tafsir-original-scope").value = tafsirReader.scope;
+    document.getElementById("tafsir-original-author").textContent = getTafsirAttribution(currentSurah, null).label;
+    document.getElementById("tafsir-original-link").href = "https://quranpedia.net/surah/1/" + surah + "/book/308";
+    if (!view.classList.contains("is-active")) return;
+    var key = selection + ":" + tafsirReader.scope + ":" + tafsirReader.start + ":" + state.language;
+    if (!force && tafsirReader.key === key) return;
+    tafsirReader.key = key;
+    var request = ++tafsirReader.request;
+    if (tafsirReader.controller) tafsirReader.controller.abort();
+    if (force) delete tafsirReader.cache[surah];
+    if (tafsirReader.cache[surah]) { showTafsirOriginal(tafsirReader.cache[surah], ayah); return; }
+    host.replaceChildren();
+    host.setAttribute("aria-busy", "true");
+    document.getElementById("tafsir-original-pages").hidden = true;
+    document.getElementById("tafsir-original-read-surah").hidden = true;
+    document.getElementById("tafsir-original-version").textContent = "";
+    setTafsirOriginalStatus("tafsirOriginalLoading", selection);
+    var controller = new AbortController();
+    tafsirReader.controller = controller;
+    var timer = window.setTimeout(function () { controller.abort(); }, 15000);
+    return window.fetch("/assets/allimquran/data/adwa-bayan/" + surah + ".json?v=2026-08-10", { signal: controller.signal, cache: force ? "reload" : "default" })
+      .then(function (response) { if (!response.ok) throw new Error("Source unavailable"); return response.json(); })
+      .then(function (data) {
+        window.clearTimeout(timer);
+        validateTafsirOriginal(data, surah);
+        if (request !== tafsirReader.request) return;
+        tafsirReader.cache[surah] = data;
+        var cached = Object.keys(tafsirReader.cache);
+        if (cached.length > 3) delete tafsirReader.cache[cached.filter(function (id) { return Number(id) !== surah; })[0]];
+        if (!view.classList.contains("is-active")) { tafsirReader.key = ""; return; }
+        showTafsirOriginal(data, ayah);
+      }).catch(function () {
+        window.clearTimeout(timer);
+        if (request !== tafsirReader.request) return;
+        host.setAttribute("aria-busy", "false");
+        setTafsirOriginalStatus("tafsirOriginalUnavailable", selection);
+      });
+  }
+
   function getTafsirEntry(surah, verse) {
     return tafsirData.entries && tafsirData.entries[getVerseKey(surah, verse)] || null;
   }
@@ -2774,6 +2976,7 @@ Object.assign(translations.ar, {"mushafNavigation": "التنقل في المص�
     renderTafsirConnections(entry);
     renderTafsirTerms(entry);
     document.getElementById("tafsir-ai-answer").textContent = formatText("tafsirAiReady", { reference: reference });
+    renderTafsirOriginal();
   }
 
   function renderTafsirAnswer(mode, question) {
@@ -9131,6 +9334,7 @@ Object.assign(translations.ar, {"mushafNavigation": "التنقل في المص�
       selectVerseByReference(state.selectedSurah, state.selectedAyah, { navigate: false });
     });
     document.getElementById("tafsir-ayah-select").addEventListener("change", function (event) {
+      tafsirReader.scope = "ayah";
       state.selectedAyah = Number(event.target.value);
       populateVerseSelectors();
       selectVerseByReference(state.selectedSurah, state.selectedAyah, { navigate: false });
