@@ -3354,3 +3354,25 @@ body.mushaf-view .quiet-recall-entry,
 .tafsir-original-arabic { white-space: pre-wrap; overflow-wrap: anywhere; font-size: clamp(20px,2vw,25px); line-height: 2; text-align: start; }
 #tafsir-original-version { display: block; color: var(--ink-soft); margin-block-start: 12px; }
 .tafsir-original-status { min-height: 1.65em; }
+
+.tafsir-search { margin-block: 20px; padding: clamp(18px,3vw,28px); border: 1px solid var(--line); border-radius: var(--radius-lg); background: #edf5ef; min-width: 0; }
+.tafsir-search h3 { font-size: clamp(22px,3vw,30px); margin: 0 0 10px; }
+.tafsir-search p { line-height: 1.7; }
+.tafsir-search form { display: grid; gap: 12px; }
+.tafsir-search label { font-weight: 700; }
+.tafsir-search textarea { box-sizing: border-box; width: 100%; min-height: 94px; resize: vertical; padding: 14px; border: 1px solid var(--line); border-radius: 14px; background: #fff; font: inherit; color: var(--ink); }
+.tafsir-search button,.tafsir-search a { display: inline-flex; justify-content: center; align-items: center; min-height: 44px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 14px; background: #fff; color: var(--forest); font: inherit; font-size: 13px; text-decoration: none; cursor: pointer; }
+.tafsir-search button[type=submit] { background: var(--forest); color: #fff; justify-self: start; font-weight: 700; }
+.tafsir-search button:disabled { opacity: .6; cursor: wait; }
+.tafsir-search [hidden] { display: none; }
+.tafsir-search :is(button,a,textarea,.tafsir-search-fullpage):focus-visible { outline: 3px solid var(--forest); outline-offset: 3px; }
+.tafsir-search-examples,.tafsir-search-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.tafsir-search-examples button { text-align: start; font-size: 12px; }
+.tafsir-search-note { color: var(--ink-soft); font-size: 12px; }
+.tafsir-search-status { font-weight: 600; font-size: 14px; min-height: 1.7em; }
+.tafsir-search-results { display: grid; gap: 16px; }
+.tafsir-search-result { padding: clamp(14px,2vw,24px); border: 1px solid var(--line); border-radius: 18px; background: #fffefa; min-width: 0; }
+.tafsir-search-result h4 { margin: 0 0 10px; font-size: 24px; direction: ltr; unicode-bidi: isolate; }
+.tafsir-search-arabic,.tafsir-search-fullpage { font-size: clamp(20px,2vw,25px); line-height: 2; overflow-wrap: anywhere; }
+.tafsir-search blockquote { margin: 12px 0; padding-inline-start: 16px; border-inline-start: 3px solid #b8cebf; }
+.tafsir-search-fullpage { white-space: pre-wrap; max-height: 65vh; overflow: auto; margin-block-start: 18px; }

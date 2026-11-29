@@ -8,7 +8,7 @@ These JSON files contain a plain-text rendering of Quranpedia's official book **
 - 114 surahs, 1,363 source anchors, 4,342 printed pages. These counts describe the export, not 6,236 independently verified ayah commentaries or a new scholarly verification of the text.
 - `manifest.json` credits Quranpedia, includes its supplied license, original export SHA-256, and checksums of all generated surah files. The text/data carry the supplied Quranpedia terms; the application's code license does not replace them.
 
-Source anchors are preserved without inventing coverage ranges. For example, this export has no anchor for 2:2 or 114:6. Its 2:3 entry includes the discussion of `هدى للمتقين` from 2:2. The UI therefore says **source anchor**, exposes the printed volume/page, and offers the surah materials when an exact anchor is absent. It does not silently return a different tafsir or assert that the author did not discuss an unindexed verse. Appendices assigned to surah 114 remain there, as in the source.
+Source anchors are preserved without inventing coverage ranges. For example, this export has no anchor for 2:2 or 114:6. Its 2:3 entry includes the discussion of `هدى للمتقين` from 2:2. The UI therefore says **source anchor**, exposes the printed volume/page, and offers the surah materials when an exact anchor is absent. It does not silently return a different tafsir or assert that the author did not discuss an unindexed verse. Appendices assigned to surah 114 remain there, as in the source. In this edition, volume 9 pages 195 onward contain mixed-authorship appendix materials; these receive a neutral label instead of automatically inheriting the continuation author.
 
 Rebuild with Python's standard library after downloading the official file:
 

@@ -2014,6 +2014,7 @@ Object.assign(translations.ar, {"mushafNavigation": "التنقل في المص�
   Object.assign(translations.ru, {
     "tafsirIntro": "Читайте арабский оригинал «Адва аль-Баян» здесь. Редакционные карточки помогают разобрать отдельные аяты.",
     "tafsirOriginalTitle": "Арабский оригинал в приложении",
+    "tafsirAppendixAuthor": "Приложение к изданию · авторство указано в тексте",
     "tafsirOriginalNote": "Оригинальный текст по выгрузке Quranpedia. Сохранены привязки источника: отдельная запись есть не для каждого аята. В режиме суры доступны все её материалы в этой версии, включая приложения в расположении источника.",
     "tafsirOpenSource": "Открыть источник",
     "tafsirReadScope": "Читать",
@@ -2037,6 +2038,7 @@ Object.assign(translations.ar, {"mushafNavigation": "التنقل في المص�
   Object.assign(translations.en, {
     "tafsirIntro": "Read the Arabic original of Adwa al-Bayan here. Editorial cards help you study selected verses.",
     "tafsirOriginalTitle": "Read the Arabic original here",
+    "tafsirAppendixAuthor": "Edition appendix · see authorship in the text",
     "tafsirOriginalNote": "Original text from the Quranpedia export. Source anchors are preserved; not every verse has a separate entry. Surah mode includes all materials assigned to it in this edition, including appendices in their source placement.",
     "tafsirOpenSource": "View source",
     "tafsirReadScope": "Read",
@@ -2060,6 +2062,7 @@ Object.assign(translations.ar, {"mushafNavigation": "التنقل في المص�
   Object.assign(translations.ar, {
     "tafsirIntro": "اقرأ النص العربي لأضواء البيان هنا، واستعن بالبطاقات التحريرية لدراسة آيات مختارة.",
     "tafsirOriginalTitle": "النص الأصلي داخل التطبيق",
+    "tafsirAppendixAuthor": "ملحق الطبعة · تُراجع نسبة الكلام في النص",
     "tafsirOriginalNote": "النص الأصلي من نسخة الموسوعة القرآنية. حُفظ ربط النص بالآيات كما في المصدر، ولا توجد مادة مستقلة لكل آية. يعرض وضع السورة جميع المواد المرتبطة بها في هذه النسخة، بما فيها الملاحق في مواضعها بالمصدر.",
     "tafsirOpenSource": "فتح المصدر",
     "tafsirReadScope": "اقرأ",
@@ -2758,13 +2761,16 @@ Object.assign(translations.ar, {"mushafNavigation": "التنقل في المص�
     document.getElementById("tafsir-original-range").textContent = (start + 1) + "–" + Math.min(start + 4, pages.length) + " / " + pages.length;
     document.getElementById("tafsir-original-version").textContent = "Quranpedia · " + data.version;
     setTafsirOriginalStatus(pages.length ? "tafsirOriginalReady" : "tafsirOriginalMissing", data.surah + (tafsirReader.scope === "ayah" ? ":" + ayah : ""));
-    pages.slice(start, start + 4).forEach(function (page) {
+    var visiblePages = pages.slice(start, start + 4);
+    document.getElementById("tafsir-original-author").textContent = visiblePages.some(function (page) { return data.surah === 114 && page.part === "9" && page.page >= 195; }) ? t("tafsirAppendixAuthor") : getTafsirAttribution({ id: data.surah }, null).label;
+    visiblePages.forEach(function (page) {
       var article = document.createElement("article");
       article.className = "tafsir-original-page";
       var reference = document.createElement("p");
       reference.className = "tafsir-original-reference";
       reference.textContent = t("tafsirSourceAnchor") + " " + data.surah + ":" + page.anchor +
         " · " + t("tafsirVolume") + " " + page.part + " · " + t("tafsirPrintedPage") + " " + page.page;
+      if (data.surah === 114 && page.part === "9" && page.page >= 195) reference.textContent += " · " + t("tafsirAppendixAuthor");
       var text = document.createElement("p");
       text.className = "tafsir-original-arabic";
       text.lang = "ar";
@@ -2952,6 +2958,14 @@ Object.assign(translations.ar, {"mushafNavigation": "التنقل في المص�
   }
 
   function renderTafsir() {
+    if (window.AllimTafsirSearch) window.AllimTafsirSearch.mount({
+      element: document.getElementById("tafsir-search"), language: state.language,
+      openVerse: function (reference) {
+        var parts = reference.split(":").map(Number);
+        tafsirReader.scope = "ayah";
+        selectVerseByReference(parts[0], parts[1], { navigate: false });
+      }
+    });
     if (!document.getElementById("tafsir-reference") || !currentSurah || !currentVerse) return;
     populateTafsirSelectors();
     var reference = getVerseKey(currentSurah, currentVerse);

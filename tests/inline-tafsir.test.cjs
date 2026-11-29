@@ -59,9 +59,10 @@ test('missing anchors never borrow a neighbouring verse or another book', async 
   assert.equal(calls.length,1);
   assert.match(nodes['tafsir-original-link'].href,/surah\/1\/2\/book\/308$/);
 });
-test('surah pages can all be read without truncation and completion stays attributed', async () => {
+test('surah pages can all be read and attribution changes for appended material', async () => {
   const {c,nodes,calls,respond}=env();c.currentSurah={id:114};c.currentVerse={ayah:1};c.tafsirReader.scope='surah';
   const task=c.renderTafsirOriginal();respond(calls[0],114);await task;
+  assert.equal(nodes['tafsir-original-author'].textContent,'completion');
   const seen=[];
   while(true){
     seen.push(...nodes['tafsir-original-text'].children.map(article=>article.children[1].textContent));
@@ -69,7 +70,7 @@ test('surah pages can all be read without truncation and completion stays attrib
     nodes['tafsir-original-next'].handlers.click();
   }
   assert.deepEqual(seen,book(114).entries.flatMap(e=>e.pages.map(p=>p.text)));
-  assert.equal(nodes['tafsir-original-author'].textContent,'completion');
+  assert.equal(nodes['tafsir-original-author'].textContent,'tafsirAppendixAuthor');
   assert.equal(calls.length,1);
   c.currentVerse={ayah:6};c.tafsirReader.scope='ayah';c.renderTafsirOriginal();
   assert.equal(c.tafsirReader.status,'tafsirOriginalMissing');
@@ -98,4 +99,13 @@ test('hidden view loads nothing and Arabic content is inserted as text', async (
   assert.equal(text.dir,'rtl');assert.equal(text.lang,'ar');assert.equal(text.innerHTML,undefined);
   assert.equal(text.textContent,'<img src=x onerror=alert(1)> نص');
   c.state.language='ar';c.renderTafsirOriginal();assert.equal(calls.length,1);
+});
+
+test('appendix pages carry a neutral authorship label instead of the continuation author', () => {
+  const {c,nodes}=env();const data=book(114);c.tafsirReader.scope='surah';
+  const pages=c.selectTafsirOriginalPages(data,1,'surah');
+  c.tafsirReader.start=pages.findIndex(p=>p.page===195);
+  c.showTafsirOriginal(data,1);
+  assert.equal(nodes['tafsir-original-author'].textContent,'tafsirAppendixAuthor');
+  assert.ok(nodes['tafsir-original-text'].children.some(article=>article.children[0].textContent.includes('tafsirAppendixAuthor')));
 });
